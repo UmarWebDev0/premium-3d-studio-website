@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@import "./styles/base.css";
+@import "./styles/chrome.css";
+@import "./styles/hero.css";
+@import "./styles/services.css";
+@import "./styles/work.css";
+@import "./styles/sections.css";
+@import "./styles/pages.css";
+
+/* ───────── Design tokens: "Copper & Verdigris" ───────── */
+@theme {
+  --color-ink: #100b0e;
+  --color-ink-2: #181014;
+  --color-plum: #2a1621;
+  --color-bone: #f1e9dc;
+  --color-sand: #ddcfba;
+  --color-ember: #ff5c2f;
+  --color-ember-deep: #c93d17;
+  --color-brass: #c9a46a;
+  --color-verdigris: #86bba8;
+  --color-patina: #12302a;
+
+  --font-display: "Bricolage", "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-mono: "Plex Mono", ui-monospace, monospace;
+
+  --radius-s: 10px;
+  --radius-m: 18px;
+  --radius-l: 30px;
+  --radius-xl: 44px;
+
+  --shadow-lift: 0 40px 80px -30px rgb(0 0 0 / 0.55), 0 8px 24px -12px rgb(0 0 0 / 0.4);
+  --shadow-soft: 0 24px 50px -28px rgb(42 22 33 / 0.45);
+
+  /* Breakpoints: mobile <768, tablet 768–1023, desktop ≥1024 */
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 80rem;
+}
+
+:root {
+  --gutter: clamp(20px, 4.5vw, 72px);
+  --section: clamp(90px, 12vw, 180px);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-io: cubic-bezier(0.76, 0, 0.24, 1);
+  --t-fast: 0.25s;
+  --t-med: 0.6s;
+  --t-slow: 1.1s;
+  --line-dark: rgb(241 233 220 / 0.14);
+  --line-light: rgb(16 11 14 / 0.14);
+}
